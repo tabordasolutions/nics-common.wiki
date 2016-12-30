@@ -19,5 +19,14 @@ To validate your image, run a container and connect to the postgis database
 
 This should give you a psql shell connected to the postgres database on the postgis host.
 
+## Execute Database Scripts
+
+The image copies the contents of the [nics-db] repository to `/opt/nics/nics-db` inside the container.
+
+The image also writes a .pgpass file such that running the `psql` command without any arguments will connect to the
+postgis database server as user postgres using the nics database. These paramters are configurable using environment
+variables to allow for variations in deployment configuration. Please reference the `Dockerfile` for details.
+
 [Docker]: https://docs.docker.com/
 [nics-docker]: https://github.com/tabordasolutions/nics-docker
+[nics-db]: https://github.com/tabordasolutions/nics-db

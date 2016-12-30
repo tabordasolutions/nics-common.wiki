@@ -2,4 +2,9 @@
 
 ## Database
 
-Hosting your own PostgreSQL? Start with [Self-Hosted Configuration](db/1-SelfHostedConfigs.md)
+1. [Self-Hosted Configuration](DB-Self-Hosted-Configs)
+1. [Application User](DB-App-User)
+1. [PostGIS](DB-PostGIS)
+1. [Databases](DB-Databases)
+
+## OpenAM

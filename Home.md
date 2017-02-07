@@ -8,4 +8,10 @@
 1. [PostGIS](DB-PostGIS)
 1. [Databases](DB-Databases)
 
+## GeoServer
+
+1. [Server Configuration](Geo-Server-Configs)
+
 ## OpenAM
+
+1. [Server Configuration](OpenAM-Server-Configs)

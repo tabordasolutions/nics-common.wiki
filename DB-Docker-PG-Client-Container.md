@@ -15,7 +15,7 @@ directory,
 
 To validate your image, run a container and connect to the postgis database
 
-    % docker run -it --rm --link nics_postgis_1:postgis nicsdb bash -c 'psql --user postgres -h postgis postgres'
+    % docker run -it --rm --network nics_default nicsdb bash -c 'psql --user postgres -h postgis postgres'
 
 This should give you a psql shell connected to the postgres database on the postgis host.
 

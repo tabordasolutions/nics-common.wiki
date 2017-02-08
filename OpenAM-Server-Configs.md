@@ -12,6 +12,10 @@ Access OpenAM by the FQDN: [am.nicsdev.tabordasolutions.net/openam](http://am.ni
 You will be presented with a default configuration and a custom configuration option. Choose the default configuration
 and select 2 passwords to use. Write them down.
 
+amAdmin/password1
+
+UrlAccessAgent/password2
+
 ## Configure OpenAM Web Policy Agent
 
 * Add the agent (webagent/webagent)
@@ -22,6 +26,7 @@ and select 2 passwords to use. Write them down.
 ## Configure NICS Group and Admin User
 
 * Good refs in the guides
+* nicsadmin/Password#1
 
 ## Configure Initial NICS User
 

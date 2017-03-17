@@ -20,6 +20,11 @@ UrlAccessAgent/password2
 
 * Add the agent (webagent/webagent). 
 Click Access Control Tab, then click top level realm. Then Click Agents. Click new agent button.
+name: webagent
+password: webagent
+server url: http://www.nicsdev.tabordasolutions.net:8080/openam
+agent url: http://www.nicsdev.tabordasolutions.net:8080
+click add/create.
 
 * Turn off FQDN check 
 * Flip the "Invert Not Enforced URLs" on Application Tab

@@ -17,7 +17,7 @@ Execute the `create_db.sh` script from the [nics-db] repo.
 create_db.sh *database_name* *database_user* 
 
 ```
-% docker run -it --rm --network nicsdocker_default -e PGDATABASE=postgres nicsdb bash -c "cd /opt/nics/nics-db && ./create_db.sh nics nics"
+% docker run -it --rm --network nics_default -e PGDATABASE=postgres nicsdb bash -c "cd /opt/nics/nics-db && ./create_db.sh nics nics"
 ```
 
 ## Create Data Databases
@@ -27,7 +27,7 @@ Execute the `create_data_dbs.sh` script from the [nics-db] repo.
 create_data_dbs.sh *database_prefix*
 
 ```
-% docker run -it --rm --network nicsdocker_default -e PGDATABASE=postgres nicsdb bash -c "cd /opt/nics/nics-db && ./create_data_dbs.sh nics"
+% docker run -it --rm --network nics_default -e PGDATABASE=postgres nicsdb bash -c "cd /opt/nics/nics-db && ./create_data_dbs.sh nics"
 ```
 
 ## Create Workspace
@@ -37,7 +37,7 @@ Execute the `scripts/create_workspace.sh` script from the [nics-db] repo.
 scripts/create_workspace.sh *database_name* *workspace_id* *workspace_name*
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_workspace.sh nics 1 Default"
+% docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_workspace.sh nics 1 Default"
 ```
 
 ## Create System
@@ -47,7 +47,7 @@ Execute the `scripts/create_system.sh` script from the [nics-db] repo.
 scripts/create_system.sh *database_name* *system_name* *system_description* *system_id* *workspace_id*
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_system.sh nics nicsweb Testing 1 1"
+% docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_system.sh nics nicsweb Testing 1 1"
 ```
 
 ## Create Organization
@@ -59,7 +59,7 @@ scripts/create_org.sh *database_name* *org_name* *org_state* *org_county* *org_p
 You can look up the orgtypeid choices in the orgtype table in [baseline_data.sql].
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_org.sh nics Testers Sacramento CA o1 8"
+% docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_org.sh nics Testers Sacramento CA o1 8"
 ```
 
 ## Create Default User
@@ -69,7 +69,7 @@ Execute the `scripts/create_default_user.sh` script from the [nics-db] repo.
 scripts/create_default_user.sh *database_name* *username* *org_id* *workspace_id*
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_default_user.sh nics tester@tabordasolutions.net 1 1"
+% docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_default_user.sh nics tester@tabordasolutions.net 1 1"
 ```
 
 ## Create Default Folders
@@ -79,7 +79,7 @@ Execute the `scripts/create_default_folders.sh` script from the [nics-db] repo.
 scripts/create_default_folders.sh *database_name* *workspace_id*
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_default_folders.sh nics 1"
+% docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db && ./scripts/create_default_folders.sh nics 1"
 ```
 
 ## Apply Schema Changes
@@ -87,7 +87,7 @@ scripts/create_default_folders.sh *database_name* *workspace_id*
 Run all the sql scripts in the changes directory, if they exist.
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "psql -f /opt/nics/nics-db/changes/6.2.sql nics"
+% docker run -it --rm --network nics_default nicsdb bash -c "psql -f /opt/nics/nics-db/changes/6.2.sql nics"
 ```
 
 ## Create Weather Maps
@@ -97,7 +97,7 @@ Execute the `datalayers/weather/weather_layers.sh` script from the [nics-db] rep
 datalayers/weather/weather_layers.sh *database_name* *workspace_id*
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "cd /opt/nics/nics-db/datalayers/weather && ./weather_layers.sh nics 1"
+% docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db/datalayers/weather && ./weather_layers.sh nics 1"
 ```
 
 ## Create Base Maps
@@ -107,7 +107,7 @@ Execute the `datalayers/maps/maps_layers.sh` script from the [nics-db] repo.
 datalayers/weather/weather_layers.sh *database_name*
 
 ```
-% docker run -it --rm --network nicsdocker_default nicsdb bash -c "cd /opt/nics/nics-db/datalayers/maps && ./maps_layers.sh nics"
+% docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db/datalayers/maps && ./maps_layers.sh nics"
 ```
 
 [baseline_data.sql]: https://github.com/tabordasolutions/nics-db/blob/master/baseline_data.sql

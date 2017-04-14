@@ -16,7 +16,7 @@ You can use the [PostgreSQL Client Container] to accomplish this task if you are
 configuration.
 
 ```
-% docker run -it --rm --network nicsdocker_default -e PGDATABASE=postgres nicsdb psql -c "CREATE USER nics WITH PASSWORD 'nics'"
+% docker run -it --rm --network nics_default -e PGDATABASE=postgres nicsdb psql -c "CREATE USER nics WITH PASSWORD 'nics'"
 ```
 
 [nics-docker]: https://github.com/tabordasolutions/nics-docker

@@ -110,6 +110,17 @@ datalayers/weather/weather_layers.sh *database_name*
 % docker run -it --rm --network nics_default nicsdb bash -c "cd /opt/nics/nics-db/datalayers/maps && ./maps_layers.sh nics"
 ```
 
+## Create RAWS DB Objects
+
+Execute the `datalayers/weather/weather_datafeed.sh` script from the [nics-db] repo.
+
+datalayers/weather/weather_datafeed.sh *database_name*
+
+```
+% docker run -it --rm --network nics_default -e PGDATABASE=postgres nicsdb bash -c "cd /opt/nics/nics-db/datalayers/weather && ./weather_datafeed.sh nics_datafeeds nics"
+```
+
+
 [baseline_data.sql]: https://github.com/tabordasolutions/nics-db/blob/master/baseline_data.sql
 [nics-db]: https://github.com/tabordasolutions/nics-db
 [nics-docker]: https://github.com/tabordasolutions/nics-docker
